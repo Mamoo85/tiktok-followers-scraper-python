@@ -1,0 +1,185 @@
+{
+ "source": "Real rows from transparent_meteorite/tiktok-followers-scraper, run on 2026-10-16. Handles of these private individuals are masked (first letter + ***); bios, ids and avatars are removed.",
+ "rows": [
+  {
+   "uniqueId": "p***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 0,
+   "followingCount": 12,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "t***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 6252,
+   "followingCount": 84,
+   "videoCount": 412,
+   "heartCount": 159846
+  },
+  {
+   "uniqueId": "h***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 38,
+   "followingCount": 1142,
+   "videoCount": 0,
+   "heartCount": 1
+  },
+  {
+   "uniqueId": "r***",
+   "verified": false,
+   "privateAccount": true,
+   "followerCount": 112,
+   "followingCount": 2578,
+   "videoCount": 2,
+   "heartCount": 20
+  },
+  {
+   "uniqueId": "h***",
+   "verified": false,
+   "privateAccount": true,
+   "followerCount": 29,
+   "followingCount": 138,
+   "videoCount": 0,
+   "heartCount": 85
+  },
+  {
+   "uniqueId": "m***",
+   "verified": false,
+   "privateAccount": true,
+   "followerCount": 43,
+   "followingCount": 561,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "k***",
+   "verified": false,
+   "privateAccount": true,
+   "followerCount": 79,
+   "followingCount": 1732,
+   "videoCount": 5,
+   "heartCount": 28
+  },
+  {
+   "uniqueId": "l***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 4,
+   "followingCount": 114,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "j***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 86,
+   "followingCount": 1297,
+   "videoCount": 0,
+   "heartCount": 5
+  },
+  {
+   "uniqueId": ".***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 5,
+   "followingCount": 260,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "y***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 1,
+   "followingCount": 33,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "y***",
+   "verified": false,
+   "privateAccount": true,
+   "followerCount": 23,
+   "followingCount": 27,
+   "videoCount": 63,
+   "heartCount": 676
+  },
+  {
+   "uniqueId": "m***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 0,
+   "followingCount": 4,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "m***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 0,
+   "followingCount": 3,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "t***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 62,
+   "followingCount": 74,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "j***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 14,
+   "followingCount": 346,
+   "videoCount": 3,
+   "heartCount": 9
+  },
+  {
+   "uniqueId": "c***",
+   "verified": false,
+   "privateAccount": true,
+   "followerCount": 145,
+   "followingCount": 1912,
+   "videoCount": 9,
+   "heartCount": 139
+  },
+  {
+   "uniqueId": "n***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 67,
+   "followingCount": 131,
+   "videoCount": 0,
+   "heartCount": 0
+  },
+  {
+   "uniqueId": "k***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 1140,
+   "followingCount": 232,
+   "videoCount": 4,
+   "heartCount": 22828
+  },
+  {
+   "uniqueId": "f***",
+   "verified": false,
+   "privateAccount": false,
+   "followerCount": 1676,
+   "followingCount": 4433,
+   "videoCount": 96,
+   "heartCount": 3036
+  }
+ ]
+}
